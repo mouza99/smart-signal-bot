@@ -2,121 +2,121 @@ const QUESTIONS = [
   {
     text: 'أكثر ما يجعلك تشعر/ين بالحب من الطرف الآخر:',
     options: [
-      { value: 'A', label: 'أ', text: 'لمسة حانية' },
-      { value: 'B', label: 'ب', text: 'عبارة صادقة' },
-      { value: 'C', label: 'ج', text: 'وقت بلا مقاطعات' },
-      { value: 'D', label: 'د', text: 'هدية رمزية' },
-      { value: 'E', label: 'هـ', text: 'أنه ينجز عنك أمرًا متعبًا' }
+      { value: 'A', label: 'A', text: 'لمسة حانية' },
+      { value: 'B', label: 'B', text: 'عبارة صادقة' },
+      { value: 'C', label: 'C', text: 'وقت بلا مقاطعات' },
+      { value: 'D', label: 'D', text: 'هدية رمزية' },
+      { value: 'E', label: 'E', text: 'أنه ينجز عنك أمرًا متعبًا' }
     ]
   },
   {
     text: 'عندما تتعب/ين بعد يوم طويل، ما الذي يريحك؟',
     options: [
-      { value: 'A', label: 'أ', text: 'حضن صامت' },
-      { value: 'B', label: 'ب', text: 'كلمات تقدير' },
-      { value: 'C', label: 'ج', text: 'جلسة هادئة معًا' },
-      { value: 'D', label: 'د', text: 'مفاجأة بسيطة' },
-      { value: 'E', label: 'هـ', text: 'إعداد وجبة/مهمة بدلًا عنك' }
+      { value: 'A', label: 'A', text: 'حضن صامت' },
+      { value: 'B', label: 'B', text: 'كلمات تقدير' },
+      { value: 'C', label: 'C', text: 'جلسة هادئة معًا' },
+      { value: 'D', label: 'D', text: 'مفاجأة بسيطة' },
+      { value: 'E', label: 'E', text: 'إعداد وجبة/مهمة بدلًا عنك' }
     ]
   },
   {
     text: 'في المناسبات، أكثر ما تنتظره:',
     options: [
-      { value: 'A', label: 'أ', text: 'سلام دافئ' },
-      { value: 'B', label: 'ب', text: 'رسالة حب جميلة' },
-      { value: 'C', label: 'ج', text: 'موعد خاص' },
-      { value: 'D', label: 'د', text: 'هدية معبرة' },
-      { value: 'E', label: 'هـ', text: 'ترتيبات مُسبقة تُريحك' }
+      { value: 'A', label: 'A', text: 'سلام دافئ' },
+      { value: 'B', label: 'B', text: 'رسالة حب جميلة' },
+      { value: 'C', label: 'C', text: 'موعد خاص' },
+      { value: 'D', label: 'D', text: 'هدية معبرة' },
+      { value: 'E', label: 'E', text: 'ترتيبات مُسبقة تُريحك' }
     ]
   },
   {
     text: 'عند الخلاف، ما الذي يُصلح الأجواء أسرع؟',
     options: [
-      { value: 'A', label: 'أ', text: 'مصافحة وملامسة مطمئنة' },
-      { value: 'B', label: 'ب', text: 'اعتذار واضح' },
-      { value: 'C', label: 'ج', text: 'حديث بهدوء ووقت' },
-      { value: 'D', label: 'د', text: 'لفتة لطيفة' },
-      { value: 'E', label: 'هـ', text: 'مبادرة عملية لحل المشكلة' }
+      { value: 'A', label: 'A', text: 'مصافحة وملامسة مطمئنة' },
+      { value: 'B', label: 'B', text: 'اعتذار واضح' },
+      { value: 'C', label: 'C', text: 'حديث بهدوء ووقت' },
+      { value: 'D', label: 'D', text: 'لفتة لطيفة' },
+      { value: 'E', label: 'E', text: 'مبادرة عملية لحل المشكلة' }
     ]
   },
   {
     text: 'إحساسك بالتقدير يرتفع عندما:',
     options: [
-      { value: 'A', label: 'أ', text: 'يُمسك يدك' },
-      { value: 'B', label: 'ب', text: 'يمدحك بصدق' },
-      { value: 'C', label: 'ج', text: 'يخصص لك وقتًا ثابتًا' },
-      { value: 'D', label: 'د', text: 'يجلب شيئًا تحبه' },
-      { value: 'E', label: 'هـ', text: 'يتطوع بمهمة عنك' }
+      { value: 'A', label: 'A', text: 'يُمسك يدك' },
+      { value: 'B', label: 'B', text: 'يمدحك بصدق' },
+      { value: 'C', label: 'C', text: 'يخصص لك وقتًا ثابتًا' },
+      { value: 'D', label: 'D', text: 'يجلب شيئًا تحبه' },
+      { value: 'E', label: 'E', text: 'يتطوع بمهمة عنك' }
     ]
   },
   {
     text: 'أجمل ذكرى لديك عادة ترتبط بـ:',
     options: [
-      { value: 'A', label: 'أ', text: 'قرب جسدي حنون' },
-      { value: 'B', label: 'ب', text: 'كلمة أثّرت بك' },
-      { value: 'C', label: 'ج', text: 'رحلة أو نزهة طويلة' },
-      { value: 'D', label: 'د', text: 'هدية لها قصة' },
-      { value: 'E', label: 'هـ', text: 'موقف خدمي لا يُنسى' }
+      { value: 'A', label: 'A', text: 'قرب جسدي حنون' },
+      { value: 'B', label: 'B', text: 'كلمة أثّرت بك' },
+      { value: 'C', label: 'C', text: 'رحلة أو نزهة طويلة' },
+      { value: 'D', label: 'D', text: 'هدية لها قصة' },
+      { value: 'E', label: 'E', text: 'موقف خدمي لا يُنسى' }
     ]
   },
   {
     text: 'عندما تكون منشغلًا، ما الذي لا تريد أن يفوتك من الشريك؟',
     options: [
-      { value: 'A', label: 'أ', text: 'لمسة مرور سريعة' },
-      { value: 'B', label: 'ب', text: 'رسالة قصيرة حلوة' },
-      { value: 'C', label: 'ج', text: 'موعدكما الأسبوعي' },
-      { value: 'D', label: 'د', text: 'مفاجأة صغيرة على المكتب' },
-      { value: 'E', label: 'هـ', text: 'تحمّل بعض أعبائك' }
+      { value: 'A', label: 'A', text: 'لمسة مرور سريعة' },
+      { value: 'B', label: 'B', text: 'رسالة قصيرة حلوة' },
+      { value: 'C', label: 'C', text: 'موعدكما الأسبوعي' },
+      { value: 'D', label: 'D', text: 'مفاجأة صغيرة على المكتب' },
+      { value: 'E', label: 'E', text: 'تحمّل بعض أعبائك' }
     ]
   },
   {
     text: 'في بداية العلاقة، ما الذي شدّك أكثر؟',
     options: [
-      { value: 'A', label: 'أ', text: 'الكاريزما واللمسات اللطيفة' },
-      { value: 'B', label: 'ب', text: 'طريقة الحديث' },
-      { value: 'C', label: 'ج', text: 'الاهتمام بالحضور' },
-      { value: 'D', label: 'د', text: 'الذوق في الإهداء' },
-      { value: 'E', label: 'هـ', text: 'الاعتمادية والمواقف' }
+      { value: 'A', label: 'A', text: 'الكاريزما واللمسات اللطيفة' },
+      { value: 'B', label: 'B', text: 'طريقة الحديث' },
+      { value: 'C', label: 'C', text: 'الاهتمام بالحضور' },
+      { value: 'D', label: 'D', text: 'الذوق في الإهداء' },
+      { value: 'E', label: 'E', text: 'الاعتمادية والمواقف' }
     ]
   },
   {
     text: 'لو شعرت بالبعد، ما الذي يعيدك للشعور بالأمان؟',
     options: [
-      { value: 'A', label: 'أ', text: 'عناق طويل' },
-      { value: 'B', label: 'ب', text: 'سماع “أحبك وأقدّرك”' },
-      { value: 'C', label: 'ج', text: 'يوم كامل معًا' },
-      { value: 'D', label: 'د', text: 'تذكار رمزي' },
-      { value: 'E', label: 'هـ', text: 'ترتيب أمورك المرهِقة' }
+      { value: 'A', label: 'A', text: 'عناق طويل' },
+      { value: 'B', label: 'B', text: 'سماع “أحبك وأقدّرك”' },
+      { value: 'C', label: 'C', text: 'يوم كامل معًا' },
+      { value: 'D', label: 'D', text: 'تذكار رمزي' },
+      { value: 'E', label: 'E', text: 'ترتيب أمورك المرهِقة' }
     ]
   },
   {
     text: 'أجمل مفاجأة هي:',
     options: [
-      { value: 'A', label: 'أ', text: 'تدليك بسيط للكتفين' },
-      { value: 'B', label: 'ب', text: 'خطاب/مذكرة حب' },
-      { value: 'C', label: 'ج', text: 'خطة يوم ممتع' },
-      { value: 'D', label: 'د', text: 'باقة/كتاب تحبّه' },
-      { value: 'E', label: 'هـ', text: 'إنهاء قائمة مهامك' }
+      { value: 'A', label: 'A', text: 'تدليك بسيط للكتفين' },
+      { value: 'B', label: 'B', text: 'خطاب/مذكرة حب' },
+      { value: 'C', label: 'C', text: 'خطة يوم ممتع' },
+      { value: 'D', label: 'D', text: 'باقة/كتاب تحبّه' },
+      { value: 'E', label: 'E', text: 'إنهاء قائمة مهامك' }
     ]
   },
   {
     text: 'لتُظهر حبك غالبًا أنت تميل إلى:',
     options: [
-      { value: 'A', label: 'أ', text: 'لمس كتفه/ا' },
-      { value: 'B', label: 'ب', text: 'قول كلمات دعم' },
-      { value: 'C', label: 'ج', text: 'اقتراح وقت مشترك' },
-      { value: 'D', label: 'د', text: 'شراء هدية' },
-      { value: 'E', label: 'هـ', text: 'القيام بخدمة' }
+      { value: 'A', label: 'A', text: 'لمس كتفه/ا' },
+      { value: 'B', label: 'B', text: 'قول كلمات دعم' },
+      { value: 'C', label: 'C', text: 'اقتراح وقت مشترك' },
+      { value: 'D', label: 'D', text: 'شراء هدية' },
+      { value: 'E', label: 'E', text: 'القيام بخدمة' }
     ]
   },
   {
     text: 'في anniversaries، أولويتك:',
     options: [
-      { value: 'A', label: 'أ', text: 'رقص/قرب جسدي' },
-      { value: 'B', label: 'ب', text: 'تبادل وعود وكلمات' },
-      { value: 'C', label: 'ج', text: 'قضاء اليوم سويًا' },
-      { value: 'D', label: 'د', text: 'شيء ملموس يُحفظ' },
-      { value: 'E', label: 'هـ', text: 'تجهيز كل التفاصيل عنه/ا' }
+      { value: 'A', label: 'A', text: 'رقص/قرب جسدي' },
+      { value: 'B', label: 'B', text: 'تبادل وعود وكلمات' },
+      { value: 'C', label: 'C', text: 'قضاء اليوم سويًا' },
+      { value: 'D', label: 'D', text: 'شيء ملموس يُحفظ' },
+      { value: 'E', label: 'E', text: 'تجهيز كل التفاصيل عنه/ا' }
     ]
   }
 ];
@@ -372,7 +372,8 @@ function renderQuestion(index, state) {
         type: 'button',
         'data-value': option.value,
         role: 'radio',
-        'aria-checked': state.answers[index] === option.value ? 'true' : 'false'
+        'aria-checked': state.answers[index] === option.value ? 'true' : 'false',
+        'aria-label': `${option.label} — ${option.text}`
       }
     });
     const label = createElement('span', { className: 'label', text: option.label });
